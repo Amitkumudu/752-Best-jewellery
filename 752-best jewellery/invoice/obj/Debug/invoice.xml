@@ -1,0 +1,401 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+invoice
+</name>
+</assembly>
+<members>
+<member name="T:invoice.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:invoice.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:invoice.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtvoucherDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.reconciliationDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.JobcardDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.CompanyDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.PODetailsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtsalesreturnDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtcompamyDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtrolDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.customerDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.custledgerDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtratemastDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.departmentDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtvoucherRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.reconciliationRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.JobcardRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.CompanyRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.PODetailsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtsalesreturnRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtcompamyRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtrolRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.customerRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.custledgerRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtratemastRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.departmentRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtvoucherRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.reconciliationRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.JobcardRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.CompanyRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.PODetailsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtsalesreturnRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtcompamyRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtrolRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.customerRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.custledgerRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.dtratemastRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsvoucher.departmentRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptheaderDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptsessionDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.sale_wtDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dtschemeDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.bill_footerDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.urd_footerDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_denominationDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_paymodeDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.CompanyDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptheaderRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptsessionRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.sale_wtRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dtschemeRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.bill_footerRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.urd_footerRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_denominationRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_paymodeRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.CompanyRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptheaderRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.rptsessionRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.sale_wtRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dtschemeRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.bill_footerRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.urd_footerRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_denominationRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.dt_paymodeRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsinvoice.CompanyRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsroder">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptsessionDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptheaderDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.sale_wtDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptsessionRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptheaderRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.sale_wtRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptsessionRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsroder.rptheaderRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:invoice.dsroder.sale_wtRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+</members>
+</doc>
